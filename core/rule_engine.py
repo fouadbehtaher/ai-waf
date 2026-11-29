@@ -1,6 +1,8 @@
 from dataclasses import dataclass, field
 from typing import List, Mapping, Optional
 
+from core.payload_normalizer import with_decoded_view
+
 
 @dataclass
 class RuleMatch:
@@ -72,13 +74,15 @@ def check_rules(
     settings=None,
 ) -> RuleResult:
     result = RuleResult()
-    payload_text = " ".join(
-        [
-            request_record.path or "",
-            request_record.query_string or "",
-            request_record.body_text or "",
-        ]
-    ).lower()
+    payload_text = with_decoded_view(
+        " ".join(
+            [
+                request_record.path or "",
+                request_record.query_string or "",
+                request_record.body_text or "",
+            ]
+        )
+    )
 
     if blacklist_record is not None:
         result.add(
