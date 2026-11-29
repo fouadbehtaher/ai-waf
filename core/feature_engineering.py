@@ -2,15 +2,37 @@ import re
 from typing import Dict
 
 from core.bot_detection import analyze_bot_signals
+from core.payload_normalizer import with_decoded_view
 
 
 SQLI_PATTERN = re.compile(
-    r"(\bunion\b|\bselect\b|\binsert\b|\bupdate\b|\bdelete\b|\bdrop\b|\bor\s+1=1\b|\bsleep\s*\(|\bwaitfor\b)",
+    r"(\bunion\s+(all\s+)?select\b|\bselect\b.{1,200}?\bfrom\b|\binsert\s+into\b|\bupdate\s+\w+\s+set\b|\bdelete\s+from\b"
+    r"|\bdrop\s+(table|database|schema)\b|\bor\s+1=1\b|\bsleep\s*\(|\bwaitfor\s+delay\b"
+    r"|\b(or|and)\s+['\"][^'\"]*['\"]\s*(=|like)"  # or 'a'='a'
+    r"|\b(or|and)\s+\d+\s*(=|<|>)\s*\d+"  # or 2 > 1
+    r"|['\"]\s*(or|and|\|\||;)\s"  # quote followed by a boolean or statement break
+    r"|\b(benchmark|extractvalue|updatexml|pg_sleep|load_file|xp_cmdshell|exec(ute)?\s*\()"
+    r"|\b(information_schema|into\s+outfile|char\s*\(\s*\d)"
+    r"|(--|#)\s*$|;\s*(shutdown|exec|select|drop)\b)",
     re.IGNORECASE,
 )
-XSS_PATTERN = re.compile(r"(<script|javascript:|onerror=|onload=|alert\s*\()", re.IGNORECASE)
-TRAVERSAL_PATTERN = re.compile(r"(\.\./|\.\.\\|%2e%2e%2f|%2e%2e\\|/etc/passwd)", re.IGNORECASE)
-COMMAND_INJECTION_PATTERN = re.compile(r"(\|\||&&|;cat\s|;ls\s|;bash\s|cmd=|/bin/sh|powershell)", re.IGNORECASE)
+XSS_PATTERN = re.compile(
+    r"(<\s*/?\s*(script|iframe|embed|object|svg|style|link|meta|body|img|input|video|audio|details|marquee|a)\b"
+    r"|\bjavascript\s*:|\bvbscript\s*:|data\s*:\s*text/html"
+    r"|\bon[a-z]{3,20}\s*=|alert\s*\(|\beval\s*\(|document\.(cookie|write|location)|fromcharcode|expression\s*\()",
+    re.IGNORECASE,
+)
+TRAVERSAL_PATTERN = re.compile(
+    r"(\.\.+[/\\]|\.\.+2f|\.\./|/etc/(passwd|shadow|group|hosts|hostname|httpd|php|apache|my\.cnf|mysql)|/proc/self"
+    r"|/var/(log|adm|www)/|boot\.ini|win\.ini|c:[/\\]windows|/opt/lampp|/usr/local/(apache|etc)|/etc/[a-z0-9._-]+\.(conf|ini|cnf)\b)",
+    re.IGNORECASE,
+)
+COMMAND_INJECTION_PATTERN = re.compile(
+    r"(\|\||&&|;\s*(cat|ls|bash|id|whoami|uname|ping|sleep|wget|curl|nc|netcat|echo|rm|sh)\b|cmd=|/bin/(ba)?sh|powershell"
+    r"|[|&`]\s*(cat|ls|id|whoami|uname|ping|sleep|wget|curl|nc|netcat|echo|rm|sh|bash)\b"
+    r"|\$\(|\$\{[^}]*\}|\$ifs|`[^`]+`|\n\s*(cat|ls|id|whoami|sleep|echo|ping)\b)",
+    re.IGNORECASE,
+)
 ENCODED_PATTERN = re.compile(r"%[0-9a-fA-F]{2}")
 
 
@@ -18,13 +40,7 @@ def extract_features(request_record, history_snapshot, rate_limit_result, settin
     path_text = request_record.path or ""
     query_text = request_record.query_string or ""
     body_text = request_record.body_text or ""
-    payload_text = " ".join(
-        [
-            path_text,
-            query_text,
-            body_text,
-        ]
-    ).lower()
+    payload_text = with_decoded_view(" ".join([path_text, query_text, body_text]))
     encoded_surface = (path_text + query_text).lower()
     encoded_matches = len(ENCODED_PATTERN.findall(encoded_surface))
     suspicious_hits = sum(1 for keyword in settings.suspicious_keywords if keyword in payload_text)
