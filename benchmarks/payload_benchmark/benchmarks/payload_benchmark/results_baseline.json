@@ -1,0 +1,80 @@
+{
+  "seed": 1337,
+  "all": {
+    "attacks": 1174,
+    "benign": 1400,
+    "true_positives": 138,
+    "false_negatives": 1036,
+    "false_positives": 39,
+    "recall": 0.1175,
+    "precision": 0.7797,
+    "f1": 0.2043,
+    "false_positive_rate": 0.0279,
+    "detection_rate_by_family": {
+      "command_injection": 0.0225,
+      "path_traversal": 0.115,
+      "sqli": 0.191,
+      "xss": 0.2991
+    },
+    "attack_count_by_family": {
+      "command_injection": 400,
+      "path_traversal": 400,
+      "sqli": 267,
+      "xss": 107
+    }
+  },
+  "dev_split": {
+    "attacks": 569,
+    "benign": 689,
+    "true_positives": 64,
+    "false_negatives": 505,
+    "false_positives": 18,
+    "recall": 0.1125,
+    "precision": 0.7805,
+    "f1": 0.1966,
+    "false_positive_rate": 0.0261,
+    "detection_rate_by_family": {
+      "command_injection": 0.0155,
+      "path_traversal": 0.125,
+      "sqli": 0.1462,
+      "xss": 0.3396
+    },
+    "attack_count_by_family": {
+      "command_injection": 194,
+      "path_traversal": 192,
+      "sqli": 130,
+      "xss": 53
+    }
+  },
+  "heldout_split": {
+    "attacks": 605,
+    "benign": 711,
+    "true_positives": 74,
+    "false_negatives": 531,
+    "false_positives": 21,
+    "recall": 0.1223,
+    "precision": 0.7789,
+    "f1": 0.2114,
+    "false_positive_rate": 0.0295,
+    "detection_rate_by_family": {
+      "command_injection": 0.0291,
+      "path_traversal": 0.1058,
+      "sqli": 0.2336,
+      "xss": 0.2593
+    },
+    "attack_count_by_family": {
+      "command_injection": 206,
+      "path_traversal": 208,
+      "sqli": 137,
+      "xss": 54
+    }
+  },
+  "status_codes": {
+    "200": 2397,
+    "403": 177
+  },
+  "latency_ms_in_process": {
+    "p50": 26.41,
+    "p95": 30.9
+  }
+}
