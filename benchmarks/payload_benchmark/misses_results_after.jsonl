@@ -1,0 +1,213 @@
+{"family": "path_traversal", "split": "dev", "payload": "/etc/wtmp"}
+{"family": "sqli", "split": "heldout", "payload": "*|"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/cpanel/logs/stats_log"}
+{"family": "sqli", "split": "heldout", "payload": "or"}
+{"family": "sqli", "split": "heldout", "payload": "%21"}
+{"family": "sqli", "split": "heldout", "payload": "or a = a"}
+{"family": "path_traversal", "split": "dev", "payload": "/proc/partitions"}
+{"family": "sqli", "split": "dev", "payload": ")"}
+{"family": "path_traversal", "split": "heldout", "payload": "/apache\\php\\php.ini"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/php/httpd.conf"}
+{"family": "sqli", "split": "heldout", "payload": "like"}
+{"family": "sqli", "split": "dev", "payload": "//"}
+{"family": "path_traversal", "split": "dev", "payload": "/proc/interrupts"}
+{"family": "path_traversal", "split": "dev", "payload": "/proc/cpuinfo"}
+{"family": "path_traversal", "split": "heldout", "payload": "/proc/net/tcp"}
+{"family": "sqli", "split": "dev", "payload": "') or ('a'='a"}
+{"family": "sqli", "split": "dev", "payload": "tz_offset"}
+{"family": "path_traversal", "split": "dev", "payload": "%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%  25%5c..%25%5c..%00"}
+{"family": "sqli", "split": "heldout", "payload": "*/*"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/ports/contrib/pure-ftpd/"}
+{"family": "sqli", "split": "heldout", "payload": " having 1=1--"}
+{"family": "path_traversal", "split": "heldout", "payload": "/.bashrc"}
+{"family": "path_traversal", "split": "heldout", "payload": "/proc/net/dev"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/security/group"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "dev", "payload": "c:\\apache\\logs\\access.log"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/defaultrouter"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/lib/php.ini"}
+{"family": "sqli", "split": "dev", "payload": "/"}
+{"family": "sqli", "split": "heldout", "payload": "declare @q nvarchar (4000) select @q ="}
+{"family": "path_traversal", "split": "heldout", "payload": "/.htpasswd"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/proftpd/modules.conf"}
+{"family": "path_traversal", "split": "heldout", "payload": "/config.asp"}
+{"family": "sqli", "split": "heldout", "payload": "delete"}
+{"family": "sqli", "split": "heldout", "payload": "hi or a=a"}
+{"family": "sqli", "split": "dev", "payload": "having"}
+{"family": "sqli", "split": "heldout", "payload": "0x730065006c0065006300740020004000400076006500 ..."}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/vsftpd.chroot_list"}
+{"family": "sqli", "split": "heldout", "payload": "%7C"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/logrotate.d/vsftpd.log"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "sqli", "split": "dev", "payload": "a'"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "sqli", "split": "dev", "payload": "21 %"}
+{"family": "sqli", "split": "heldout", "payload": "procedure"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/init.d/apache2"}
+{"family": "path_traversal", "split": "heldout", "payload": "/Volumes/Macintosh_HD1/usr/local/php4/httpd.conf.php"}
+{"family": "sqli", "split": "dev", "payload": "as"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/security/passwd"}
+{"family": "sqli", "split": "heldout", "payload": "exec sp"}
+{"family": "path_traversal", "split": "dev", "payload": "/Program Files\\Apache Group\\Apache\\conf\\httpd.conf"}
+{"family": "sqli", "split": "dev", "payload": "\"hi\"\") or (\"\"a\"\"=\"\"a\""}
+{"family": "sqli", "split": "dev", "payload": "%2A%28%7C%28mail%3D%2A%29%29"}
+{"family": "path_traversal", "split": "dev", "payload": "L2V0Yy9tYXN0ZXIucGFzc3dk"}
+{"family": "sqli", "split": "heldout", "payload": "?"}
+{"family": "sqli", "split": "dev", "payload": "0x77616974666F722064656C61792027303A303A313027 ..."}
+{"family": "path_traversal", "split": "heldout", "payload": "/Volumes/Macintosh_HD1/opt/apache/conf/httpd.conf"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "passwd"}
+{"family": "sqli", "split": "heldout", "payload": "%28"}
+{"family": "sqli", "split": "heldout", "payload": "char%4039%41%2b%40SELECT"}
+{"family": "path_traversal", "split": "dev", "payload": "/boot/grub/grub.conf"}
+{"family": "sqli", "split": "dev", "payload": "|"}
+{"family": "sqli", "split": "dev", "payload": "%2A%7C"}
+{"family": "sqli", "split": "heldout", "payload": "declare @s varchar (8000) select @s = 0x73656c ..."}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/php/lib/php.ini"}
+{"family": "path_traversal", "split": "dev", "payload": "ZXRjL3Bhc3N3ZA=="}
+{"family": "path_traversal", "split": "dev", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "sqli", "split": "dev", "payload": "declare @s varchar(200) select @s = 0x77616974 ..."}
+{"family": "sqli", "split": "heldout", "payload": "password:*/=1--"}
+{"family": "path_traversal", "split": "dev", "payload": "config.js"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/release"}
+{"family": "sqli", "split": "heldout", "payload": "declare @s varchar (200) select @s = 0x73656c6 ..."}
+{"family": "sqli", "split": "dev", "payload": "PRINT"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "sqli", "split": "heldout", "payload": "declare @q nvarchar (200) 0x730065006c00650063 ..."}
+{"family": "sqli", "split": "dev", "payload": "' (select top 1"}
+{"family": "path_traversal", "split": "dev", "payload": "/root/.bash_logut"}
+{"family": "path_traversal", "split": "dev", "payload": "/var/log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/var/run/mysqld/mysqld.pid"}
+{"family": "sqli", "split": "dev", "payload": "truncate"}
+{"family": "path_traversal", "split": "dev", "payload": "/bin/php.ini"}
+{"family": "path_traversal", "split": "heldout", "payload": "/root/.ksh_history"}
+{"family": "path_traversal", "split": "heldout", "payload": "/.logout"}
+{"family": "sqli", "split": "dev", "payload": "'"}
+{"family": "path_traversal", "split": "heldout", "payload": "/apache/logs/error_log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/sudoers"}
+{"family": "sqli", "split": "heldout", "payload": "declare @q nvarchar (200) select @q = 0x770061 ..."}
+{"family": "sqli", "split": "heldout", "payload": " (select top 1"}
+{"family": "sqli", "split": "heldout", "payload": "0x770061006900740066006F0072002000640065006C00 ..."}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/wu-ftpd/ftpaccess"}
+{"family": "sqli", "split": "dev", "payload": "or a=a"}
+{"family": "sqli", "split": "heldout", "payload": " or a = a"}
+{"family": "sqli", "split": "dev", "payload": "@variable"}
+{"family": "sqli", "split": "dev", "payload": "%20or%20x=x"}
+{"family": "path_traversal", "split": "heldout", "payload": "/Program Files\\Apache Group\\Apache\\logs\\access.log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/Volumes/Macintosh_HD1/usr/local/php/lib/php.ini"}
+{"family": "sqli", "split": "heldout", "payload": "')%20or%20('x'='x"}
+{"family": "sqli", "split": "heldout", "payload": "--sp_password"}
+{"family": "path_traversal", "split": "dev", "payload": "/%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%00"}
+{"family": "path_traversal", "split": "heldout", "payload": "c:\\Program Files\\Apache Group\\Apache\\logs\\access.log"}
+{"family": "path_traversal", "split": "dev", "payload": "/.profile"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/logrotate.d/ftp"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/wu-ftpd/ftpusers"}
+{"family": "path_traversal", "split": "dev", "payload": "/php4\\php.ini"}
+{"family": "path_traversal", "split": "heldout", "payload": "/apache2/logs/access_log"}
+{"family": "sqli", "split": "heldout", "payload": "handler"}
+{"family": "path_traversal", "split": "heldout", "payload": "C:\\inetpub\\wwwroot\\global.asa"}
+{"family": "path_traversal", "split": "dev", "payload": "/core/config.php"}
+{"family": "sqli", "split": "dev", "payload": ") or (a=a"}
+{"family": "sqli", "split": "dev", "payload": "("}
+{"family": "path_traversal", "split": "dev", "payload": "database.js"}
+{"family": "sqli", "split": "heldout", "payload": "exec xp"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/security/environ"}
+{"family": "sqli", "split": "dev", "payload": "hi') or ('a'='a"}
+{"family": "sqli", "split": "dev", "payload": ")%20or%20('x'='x"}
+{"family": "path_traversal", "split": "heldout", "payload": "/%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..winnt/desktop.ini"}
+{"family": "path_traversal", "split": "dev", "payload": "/Volumes/webBackup/opt/apache2/conf/httpd.conf"}
+{"family": "sqli", "split": "heldout", "payload": "sqlvuln"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/mailman/mm_cfg.py"}
+{"family": "sqli", "split": "heldout", "payload": "desc"}
+{"family": "sqli", "split": "heldout", "payload": "%20'sleep%2050'"}
+{"family": "sqli", "split": "heldout", "payload": "asc"}
+{"family": "path_traversal", "split": "dev", "payload": "/php5\\php.ini"}
+{"family": "path_traversal", "split": "dev", "payload": "config.php"}
+{"family": "path_traversal", "split": "dev", "payload": "/WINDOWS\\php.ini"}
+{"family": "path_traversal", "split": "heldout", "payload": "/var/saf/_log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/pkgsrc/net/pureftpd/"}
+{"family": "path_traversal", "split": "dev", "payload": "/apache2/logs/access.log"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/wu-ftpd/ftphosts"}
+{"family": "sqli", "split": "dev", "payload": "%C0%80%27%C0%80%C0%80%C0%80O%C0%82R%C0%80%C0%801%C0%80%C0%A11"}
+{"family": "path_traversal", "split": "dev", "payload": "/Volumes/Macintosh_HD1/opt/apache2/conf/httpd.conf"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "/.ssh/authorized_keys"}
+{"family": "sqli", "split": "heldout", "payload": ",@variable"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "web.config"}
+{"family": "sqli", "split": "dev", "payload": "sqlvuln;"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "/var/lp/logs/lpNet"}
+{"family": "sqli", "split": "dev", "payload": "(sqlvuln)"}
+{"family": "path_traversal", "split": "dev", "payload": "/php\\php.ini"}
+{"family": "sqli", "split": "dev", "payload": "PRINT @@variable"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/php4/httpd.conf"}
+{"family": "path_traversal", "split": "dev", "payload": "/usr/apache/conf/httpd.conf"}
+{"family": "sqli", "split": "dev", "payload": " or 2 between 1 and 3"}
+{"family": "sqli", "split": "heldout", "payload": "%2A%28%7C%28objectclass%3D%2A%29%29"}
+{"family": "sqli", "split": "dev", "payload": " -- &password="}
+{"family": "path_traversal", "split": "dev", "payload": "/var/lp/logs/requests"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/vfstab"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/motd"}
+{"family": "sqli", "split": "heldout", "payload": ") or ('a'='a"}
+{"family": "sqli", "split": "heldout", "payload": "select"}
+{"family": "path_traversal", "split": "heldout", "payload": "/.passwd"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/spool/lp/log"}
+{"family": "sqli", "split": "heldout", "payload": "26 %"}
+{"family": "sqli", "split": "heldout", "payload": "limit"}
+{"family": "path_traversal", "split": "dev", "payload": "/usr/sbin/pure-config.pl"}
+{"family": "path_traversal", "split": "heldout", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "path_traversal", "split": "heldout", "payload": "dbase.php a"}
+{"family": "path_traversal", "split": "dev", "payload": "c:\\Program Files\\Apache Group\\Apache\\logs\\error.log"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/opt/ipf/ipnat.conf"}
+{"family": "path_traversal", "split": "heldout", "payload": "/opt/xampp/logs/access.log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/protpd/proftpd.conf"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/cpanel/logs/license_log"}
+{"family": "sqli", "split": "heldout", "payload": "to_timestamp_tz"}
+{"family": "sqli", "split": "heldout", "payload": "*(|(mail=*))"}
+{"family": "sqli", "split": "dev", "payload": "'sqlattempt1"}
+{"family": "sqli", "split": "dev", "payload": "<>\"'%;)(&+"}
+{"family": "sqli", "split": "dev", "payload": "update"}
+{"family": "sqli", "split": "dev", "payload": "3.10E+17"}
+{"family": "sqli", "split": "heldout", "payload": "distinct"}
+{"family": "path_traversal", "split": "dev", "payload": "db.php"}
+{"family": "sqli", "split": "dev", "payload": "*(|(objectclass=*))"}
+{"family": "sqli", "split": "dev", "payload": "29 %"}
+{"family": "sqli", "split": "dev", "payload": "28 %"}
+{"family": "path_traversal", "split": "heldout", "payload": "/proc/net/route"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/security/user"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/http/conf/httpd.conf"}
+{"family": "path_traversal", "split": "dev", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "path_traversal", "split": "dev", "payload": "C:/inetpub/wwwroot/global.asa"}
+{"family": "path_traversal", "split": "dev", "payload": "/var/lock/samba"}
+{"family": "path_traversal", "split": "dev", "payload": "Li4vLi4vZXRjL3Bhc3N3ZA=="}
+{"family": "sqli", "split": "dev", "payload": "&"}
+{"family": "sqli", "split": "dev", "payload": "uni/**/on sel/**/ect"}
+{"family": "sqli", "split": "dev", "payload": "bfilename"}
+{"family": "sqli", "split": "heldout", "payload": "%26"}
+{"family": "path_traversal", "split": "heldout", "payload": "/usr/local/pureftpd/etc/pureftpd.pdb"}
+{"family": "sqli", "split": "dev", "payload": "+sqlvuln"}
+{"family": "sqli", "split": "dev", "payload": "0"}
+{"family": "path_traversal", "split": "heldout", "payload": "/logs/error.log"}
+{"family": "sqli", "split": "heldout", "payload": "insert"}
+{"family": "path_traversal", "split": "heldout", "payload": "%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%ef%bd%82%ef%bd%8f%ef%bd%8f%ef%bd%94%e2%80%a4%e2%85%b0%ef%bd%8e%e2%85%b0"}
+{"family": "path_traversal", "split": "dev", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "sqli", "split": "heldout", "payload": "replace"}
+{"family": "path_traversal", "split": "dev", "payload": "/opt/xampp/logs/access_log"}
+{"family": "sqli", "split": "heldout", "payload": " or 'whatever' in ('whatever')"}
+{"family": "path_traversal", "split": "dev", "payload": "/Program Files\\Apache Group\\Apache\\logs\\error.log"}
+{"family": "path_traversal", "split": "heldout", "payload": "/etc/pureftpd.passwd"}
+{"family": "sqli", "split": "heldout", "payload": "(sqlattempt2)"}
+{"family": "path_traversal", "split": "heldout", "payload": "/C:/inetpub/ftproot/"}
+{"family": "path_traversal", "split": "dev", "payload": "Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA=="}
+{"family": "sqli", "split": "heldout", "payload": "!"}
+{"family": "sqli", "split": "heldout", "payload": "&apos;%20OR"}
+{"family": "path_traversal", "split": "dev", "payload": "/etc/netconfig"}
+{"family": "sqli", "split": "dev", "payload": "declare @s varchar(22) select @s ="}
+{"family": "path_traversal", "split": "dev", "payload": "/.sh_history"}
+{"family": "sqli", "split": "dev", "payload": "//*"}
+{"family": "sqli", "split": "dev", "payload": "%29"}
+{"family": "sqli", "split": "heldout", "payload": "order by"}
